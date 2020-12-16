@@ -1,6 +1,6 @@
 # Naming Conventions
 
-## For all languages: 
+## Everywhere:
 Write self explaining code with 3 or 4 words. That means use variable and function names which explain themselves.  
 E.g.: **Use validateTaskInput()** instead of val().
 
