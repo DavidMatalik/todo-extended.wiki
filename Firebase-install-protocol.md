@@ -119,3 +119,13 @@ firebase deploy
 Nach der Bereitstellung können Sie Ihre App über todo-extended.web.app ansehen
 
 Brauchen Sie Hilfe? In der Dokumentation zu Hosting finden Sie nützliche Informationen.
+
+# David firebase install protocol
+1. git fetch
+2. git checkout firbase
+3. Login firebase console via browser
+4. open VS Code 
+5. npm install => firebase wird installiert
+6. npm install -g firebase-tools => CLI firebase wird installiert
+7. firebase login => Firbase CLI wird authentifiziert
+8. firebase deploy => success
