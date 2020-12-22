@@ -2,7 +2,7 @@
 git --help
 
 ### Delete local branch (useful after Pull Request, when remote branch was deleted)
-git branch -d <local-branch>
+git branch -d **local-branch**
 
 ### Force delete local branch
-git branch -D <local-branch>
+git branch -D **local-branch**
