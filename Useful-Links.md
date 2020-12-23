@@ -13,5 +13,5 @@
 
 [Add Firebase to your JavaScript project](https://firebase.google.com/docs/web/setup?authuser=0)
 
-[Authenticate with Firebase in JavaScript Using a Custom Authentication System](https://firebase.google.com/docs/auth/web/custom-auth?authuser=0)
+[Easily add sign-in to your Web app with FirebaseUI](https://firebase.google.com/docs/auth/web/firebaseui)
 
