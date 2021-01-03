@@ -6,6 +6,12 @@
 
 [Functional Mixins in JS as class alternative](https://medium.com/javascript-scene/functional-mixins-composing-software-ffb66d5e731c)
 
+# Webpack
+
+[Import CSS file into JS file](https://webpack.js.org/loaders/css-loader/)
+
+[Import CSS file into JS file (2)](https://blog.jakoblind.no/css-modules-webpack/)
+
 [History of Javascript, Webpack e.g.](https://medium.com/the-node-js-collection/modern-javascript-explained-for-dinosaurs-f695e9747b70)
 
 # Firebase
