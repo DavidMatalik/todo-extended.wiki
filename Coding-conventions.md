@@ -7,7 +7,7 @@ E.g.: **Use validateTaskInput()** instead of val().
 Start variable or function with lowercase.  
 E.g.: **Use addTaskItem()** instead of AddTaskItem()
 
-Describe what a function does: Put a verb as the first word.
+Describe what a function does: Put a verb as the first word.  
 E.g.: **Use deleteTaskItem()** instead of taskItemDeletion()
 
 ## HTML:
