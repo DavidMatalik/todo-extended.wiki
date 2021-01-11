@@ -7,3 +7,15 @@ git branch -d **local-branch**
 
 ### Force delete local branch
 git branch -D **local-branch**
+
+# Webpack
+### Open help
+webpack --help
+
+### Use webpack locally
+npx webpack
+
+### Use webpack in production mode (to minify code)
+webpack -p (maybe outdated in newer webpack version)
+
+
