@@ -18,4 +18,8 @@ npx webpack
 ### Use webpack in production mode (to minify code)
 webpack -p (maybe outdated in newer webpack version)
 
+### Analyzing Bundle (webpack-bundle-analyzer must be installed)
+webpack --analyze
 
+###
+webpack serve --mode development
