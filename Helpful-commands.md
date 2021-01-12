@@ -21,5 +21,5 @@ webpack -p (maybe outdated in newer webpack version)
 ### Analyzing Bundle (webpack-bundle-analyzer must be installed)
 webpack --analyze
 
-###
+### Start webpack dev server in development mode
 webpack serve --mode development
