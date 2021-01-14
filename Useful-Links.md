@@ -23,3 +23,5 @@
 
 [Easily add sign-in to your Web app with FirebaseUI](https://firebase.google.com/docs/auth/web/firebaseui)
 
+[Firebase CLI-Referenz](https://firebase.google.com/docs/cli#the_firebasejson_file)
+
