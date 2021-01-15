@@ -14,7 +14,9 @@
 
 [History of Javascript, Webpack e.g.](https://medium.com/the-node-js-collection/modern-javascript-explained-for-dinosaurs-f695e9747b70)
 
-[bundle-analysis](https://webpack.js.org/guides/code-splitting/#bundle-analysis)
+[Bundle Analysis](https://webpack.js.org/guides/code-splitting/#bundle-analysis)
+
+[Code Splitting](https://webpack.js.org/guides/code-splitting/#root)
 
 # Firebase
 [Console](https://console.firebase.google.com/?authuser=0)
