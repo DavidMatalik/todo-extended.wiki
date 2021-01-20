@@ -16,6 +16,10 @@ webpack --help
 npx webpack
 
 ### Use webpack in production mode (to minify code)
+
+# Firebase
+### Update to the latest CLI version
+npm install -g firebase-tools
 webpack -p (maybe outdated in newer webpack version)
 
 ### Analyzing Bundle (webpack-bundle-analyzer must be installed)
