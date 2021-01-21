@@ -20,6 +20,8 @@
 
 [Lazy Load Import Firebase (dynamic import)](https://gist.github.com/dyaa/8f8d1f8964160630f2475fe26a2e6150)
 
+[Getting started with ES6, Babel and Webpack](https://medium.com/@jameswenzel/getting-started-with-es6-babel-and-webpack-680f0200e19c)
+
 # Firebase
 [Console](https://console.firebase.google.com/?authuser=0)
 
