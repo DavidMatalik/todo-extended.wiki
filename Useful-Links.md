@@ -31,3 +31,5 @@
 
 [Firebase CLI-Referenz](https://firebase.google.com/docs/cli)
 
+[Firebase bundle size](https://davidea.st/articles/firebase-bundle-size)
+
