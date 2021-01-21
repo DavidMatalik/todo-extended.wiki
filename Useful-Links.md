@@ -18,6 +18,8 @@
 
 [Code Splitting](https://webpack.js.org/guides/code-splitting/#root)
 
+[Lazy Load Import Firebase (dynamic import)](https://gist.github.com/dyaa/8f8d1f8964160630f2475fe26a2e6150)
+
 # Firebase
 [Console](https://console.firebase.google.com/?authuser=0)
 
