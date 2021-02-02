@@ -23,6 +23,8 @@
 [Getting started with ES6, Babel and Webpack](https://medium.com/@jameswenzel/getting-started-with-es6-babel-and-webpack-680f0200e19c)
 
 # Firebase
+[Firebase web codelab](https://codelabs.developers.google.com/codelabs/firebase-web?hl=de#0)
+
 [Console](https://console.firebase.google.com/?authuser=0)
 
 [Add Firebase to your JavaScript project](https://firebase.google.com/docs/web/setup?authuser=0)
