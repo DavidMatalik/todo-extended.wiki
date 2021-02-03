@@ -37,3 +37,11 @@
 
 [Firebase Realtime DB methods Reference](https://firebase.google.com/docs/reference/node/firebase.database.Reference)
 
+# ESLint
+[TOP introduction to Style Guides and Linting](https://www.theodinproject.com/courses/javascript/lessons/linting)
+
+[ESLint Rules Reference](https://eslint.org/docs/rules/)
+
+[Configure ESLint in VS Code](http://shripalsoni.com/blog/configure-eslint-in-visual-studio-code/)
+
+[Configure auto-fix on save in VS Code](https://www.digitalocean.com/community/tutorials/workflow-auto-eslinting#adding-vscode-autosave)
