@@ -35,3 +35,5 @@
 
 [Firebase bundle size](https://davidea.st/articles/firebase-bundle-size)
 
+[Firebase Realtime DB methods Reference](https://firebase.google.com/docs/reference/node/firebase.database.Reference)
+
