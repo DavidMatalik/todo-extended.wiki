@@ -1,3 +1,16 @@
+# Agenda 03.02.2021
+
+### 19.00 - 19.20: Schritte vom letzten Treffen
+1. 2 Beispiel Listen und je 2-3 Tasks in DB schreiben
+1. User Darstellung in App implementieren
+1. Linting
+1. Firebase Realtime DB an Objekte anbinden
+1. (Styling)
+### 19.20 - 19.40: Potenzielle neue Schritte besprechen
+1. 
+1. 
+### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal  
+
 # Agenda 13.01.2021
 
 ### 19.00 - 19.20: Aufgaben letzte Woche besprechen
