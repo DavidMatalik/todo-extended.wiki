@@ -12,4 +12,4 @@
 
 4. Install ESLint for VS Code if you like to: http://shripalsoni.com/blog/configure-eslint-in-visual-studio-code/
 
-5. Turn on autofix on save in VS Code if you want to: https://www.digitalocean.com/community/tutorials/workflow-auto-eslinting#adding-vscode-autosave
+5. Turn on auto-fix on save in VS Code if you want to: https://www.digitalocean.com/community/tutorials/workflow-auto-eslinting#adding-vscode-autosave
