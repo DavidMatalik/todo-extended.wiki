@@ -8,7 +8,7 @@
 	- What format do you want your config file to be in? JavaScript
 	- Local ESLint installation not found – Would you like to install them now with npm? Yes
 
-3. You can now run eslint on a file of your project in the console with: eslint filename 
+3. You can now run eslint on a file of your project in the console with: (npx) eslint filename 
 
 4. Install ESLint for VS Code if you like to: http://shripalsoni.com/blog/configure-eslint-in-visual-studio-code/
 
