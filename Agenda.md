@@ -8,7 +8,9 @@
 1. 
 1. 
 ### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal  
-  
+1. Write 3 default lists and per list 2 tasks in database.
+1. Make index.js work with linting.
+1. Implement model structure in Firebase Realtime DB
 
 # Agenda 03.02.2021
 
