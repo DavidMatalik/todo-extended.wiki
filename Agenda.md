@@ -1,3 +1,15 @@
+# Agenda 18.02.2021
+
+### 19.00 - 19.20: Schritte vom letzten Treffen
+1. Implement User view in App
+1. Implement Firebase Authentication
+1. Implement a JS Linter
+### 19.20 - 19.40: Potenzielle neue Schritte besprechen
+1. 
+1. 
+### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal  
+  
+
 # Agenda 03.02.2021
 
 ### 19.00 - 19.20: Schritte vom letzten Treffen
