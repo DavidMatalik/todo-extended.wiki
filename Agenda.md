@@ -1,3 +1,26 @@
+# 19.05.2021 (17:45 Uhr)
+
+### 19.00 - 19.20: Schritte vom letzten Treffen
+1. Notizen als Fußnoten mit Bezug (Ziffern) im UML einfügen (David)
+2. (Farbige) Darstellung der Beziehungen zwischen den Klassen herausarbeiten (David)
+3. Wie kann man die Verbindung zwischen Liste und Task(s) am besten abbilden? (Array/Id's?) (Christian)
+### 19.20 - 19.40: Potenzielle neue Schritte besprechen
+
+### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal 
+
+# 05.05.2021
+
+### 19.00 - 19.20: Schritte vom letzten Treffen
+1. Model-Controller Verbindung (Tania)
+### 19.20 - 19.40: Potenzielle neue Schritte besprechen
+1. Darstellung UML Beziehung
+https://creately.com/blog/diagrams/class-diagram-relationships/
+### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal 
+1. Notizen als Fußnoten mit Bezug (Ziffern) im UML einfügen (David)
+2. (Farbige) Darstellung der Beziehungen zwischen den Klassen herausarbeiten (David)
+3. Wie kann man die Verbindung zwischen Liste und Task(s) am besten abbilden? (Array/Id's?) (Christian)
+
+
 # Agenda 18.02.2021
 
 ### 19.00 - 19.20: Schritte vom letzten Treffen
