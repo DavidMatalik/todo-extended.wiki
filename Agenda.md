@@ -5,7 +5,9 @@
 2. (Farbige) Darstellung der Beziehungen zwischen den Klassen herausarbeiten (David)
 3. Wie kann man die Verbindung zwischen Liste und Task(s) am besten abbilden? (Array/Id's?) (Christian)
 ### 19.20 - 19.40: Potenzielle neue Schritte besprechen
-
+1. Einführung in JS Data Structures und was wir für Entscheidungen treffen müssen
+=> https://adrianmejia.com/data-structures-for-beginners-trees-binary-search-tree-tutorial/
+=> Tree Data Structure (DOM Tree/Database Tree/Code Missing Tree?)
 ### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal 
 
 # 05.05.2021
