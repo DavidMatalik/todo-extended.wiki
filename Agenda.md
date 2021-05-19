@@ -8,6 +8,7 @@
 1. Einführung in JS Data Structures und was wir für Entscheidungen treffen müssen
 => https://adrianmejia.com/data-structures-for-beginners-trees-binary-search-tree-tutorial/
 => Tree Data Structure (DOM Tree/Database Tree/Code Missing Tree?)
+2. Einheitliche commits schreiben - einigen auf commit struktur
 ### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal 
 
 # 05.05.2021
