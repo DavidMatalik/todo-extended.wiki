@@ -1,9 +1,11 @@
 # 02.06.2021 (18:30 Uhr)
 
 ### 19.00 - 19.20: Schritte vom letzten Treffen
-
+1. Weiteres Einlesen in Data Structure, evtl. Entscheidung Verbindung zwischen Liste und Task(s) (Array/Id's?) (Christian)
+2. Fußnoten vereinheitlichen (David)
+3. Offene Fragen in eigenen Bereich (David)
 ### 19.20 - 19.40: Potenzielle neue Schritte besprechen
-
+1. Von David zeigen lassen, wie in der ToDo App (https://github.com/DavidMatalik/todo) die Listen Objekte behandelt werden und wie dort Tasks zwischen den Listen verschoben werden.
 ### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal 
 
 # 19.05.2021 (17:45 Uhr)
