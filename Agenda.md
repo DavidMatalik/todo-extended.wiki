@@ -1,8 +1,11 @@
 # 09.06.2021 (18:30 Uhr)
 
 ### 19.00 - 19.20: Schritte vom letzten Treffen
+- Vorher kurz Gedanken zu Einarbeitung User Object machen
 
 ### 19.20 - 19.40: Potenzielle neue Schritte besprechen
+- Einführung von Sprints (Sprintplanung/Sprintreview/...) mit kleinen Ergebnissen --> Neues Repo?!
+- Was könnte das erste kleine Ergebnis sein für nächstes Meeting?
 
 ### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal 
 
