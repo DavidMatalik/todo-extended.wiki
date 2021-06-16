@@ -1,7 +1,7 @@
 ## Sprint planning
 
 - How long? (1-4 weeks)
-- Result(s) at the end?
+- Wanted result(s) at the end?
 - Who takes care of which task?
 
 ## Sprint execution
