@@ -1,3 +1,17 @@
+# 30.06.2021 (18:30 Uhr)
+
+### 19.00 - 19.20: Schritte vom letzten Treffen
+- Vorher kurz Gedanken zu Einarbeitung User Object machen
+- Tasks-Lists-Strukturierung: Variante 1 oder Variante 2? Siehe UML-Diagramm
+- Sprintplanung (Christian)
+- Test-Framework aufsetzen (Christian)
+- Einen CRUD Test für item schreiben (David)
+
+### 19.20 - 19.40: Potenzielle neue Schritte besprechen
+
+
+### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal 
+
 # 09.06.2021 (18:30 Uhr)
 
 ### 19.00 - 19.20: Schritte vom letzten Treffen
@@ -9,6 +23,9 @@
 - Was könnte das erste kleine Ergebnis sein für nächstes Meeting?
 
 ### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal 
+- Sprintplanung (Christian)
+- Test-Framework aufsetzen (Christian)
+- Einen CRUD Test für item schreiben (David)
 
 # 02.06.2021 (18:30 Uhr)
 
