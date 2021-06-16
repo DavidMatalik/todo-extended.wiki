@@ -2,6 +2,7 @@
 
 ### 19.00 - 19.20: Schritte vom letzten Treffen
 - Vorher kurz Gedanken zu Einarbeitung User Object machen
+- Tasks-Lists-Strukturierung: Variante 1 oder Variante 2? Siehe UML-Diagramm
 
 ### 19.20 - 19.40: Potenzielle neue Schritte besprechen
 - Einführung von Sprints (Sprintplanung/Sprintreview/...) mit kleinen Ergebnissen --> Neues Repo?!
