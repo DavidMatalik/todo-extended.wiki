@@ -1,3 +1,25 @@
+# 14.07.2021 (18.30)
+
+### 19.00 - 19.20: Schritte vom letzten Treffen
+- Recherche import statement in test files (Christian)
+- FirebaseDB/FirebaseDb anschauen und Entscheidung dazu treffen (David)
+### 19.20 - 19.40: Potenzielle neue Schritte besprechen
+1. 
+1. 
+### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal  
+  
+
+# 07.07.2021 (18.30)
+
+### 19.00 - 19.20: Schritte vom letzten Treffen
+- Vorher kurz Gedanken zu Einarbeitung User Object machen
+- Tasks-Lists-Strukturierung: Variante 1 oder Variante 2? Siehe UML-Diagramm
+### 19.20 - 19.40: Potenzielle neue Schritte besprechen
+1. 
+1. 
+### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal  
+
+
 # 30.06.2021 (18:30 Uhr)
 
 ### 19.00 - 19.20: Schritte vom letzten Treffen
@@ -11,6 +33,8 @@
 
 
 ### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal 
+- Recherche import statement in test files
+- FirebaseDB/FirebaseDb anschauen und Entscheidung dazu treffen
 
 # 09.06.2021 (18:30 Uhr)
 
