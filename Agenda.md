@@ -4,8 +4,9 @@
 - Recherche import statement in test files (Christian)
 - FirebaseDB/FirebaseDb anschauen und Entscheidung dazu treffen (David)
 ### 19.20 - 19.40: Potenzielle neue Schritte besprechen
-1. 
-1. 
+- Order-/Dateistruktur nach UML Diagramm erstellen
+- User-/Auth-/Firebase Part aufräumen
+ 
 ### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal  
   
 
@@ -18,7 +19,9 @@
 1. 
 1. 
 ### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal  
-
+- Recherche import statement in test files (Christian)
+- FirebaseDB/FirebaseDb anschauen und Entscheidung dazu treffen (David)
+- Project issues erledigen
 
 # 30.06.2021 (18:30 Uhr)
 
