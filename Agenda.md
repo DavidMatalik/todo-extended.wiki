@@ -6,6 +6,7 @@
 ### 19.20 - 19.40: Potenzielle neue Schritte besprechen
 - Order-/Dateistruktur nach UML Diagramm erstellen
 - User-/Auth-/Firebase Part aufräumen
+- für setTitle noch tests schreiben
  
 ### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal  
   
