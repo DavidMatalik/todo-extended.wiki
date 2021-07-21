@@ -1,4 +1,16 @@
-# 14.07.2021 (18.30)
+# 28.07.2021 (18:30)
+
+### 19.00 - 19.20: Schritte vom letzten Treffen
+- für setTitle noch tests schreiben (David) 
+- title Implementierung (David)
+- Order-/Dateistruktur nach UML Diagramm erstellen (Christian)
+- ID Simple Test mit Länge und ob String (Christian)
+- Recherche import statement in test files (Christian)
+### 19.20 - 19.40: Potenzielle neue Schritte besprechen
+- User-/Auth-/Firebase Part aufräumen (Christian)
+### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal  
+
+# 21.07.2021 (18:30)
 
 ### 19.00 - 19.20: Schritte vom letzten Treffen
 - Recherche import statement in test files (Christian)
