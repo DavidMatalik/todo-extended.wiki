@@ -45,3 +45,6 @@
 [Configure ESLint in VS Code](http://shripalsoni.com/blog/configure-eslint-in-visual-studio-code/)
 
 [Configure auto-fix on save in VS Code](https://www.digitalocean.com/community/tutorials/workflow-auto-eslinting#adding-vscode-autosave)
+
+# Testing
+[How To Test a Node.js Module with Mocha and Assert](https://www.digitalocean.com/community/tutorials/how-to-test-a-node-js-module-with-mocha-and-assert)
