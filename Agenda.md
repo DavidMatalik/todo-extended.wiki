@@ -1,3 +1,13 @@
+# 11.08.2021 (18:30)
+
+### 19.00 - 19.20: Schritte vom letzten Treffen
+- ToDos aus Sprint 3 (siehe Project Board)
+- title Implementierung (David)
+- Ziel: using import statement (not require)
+### 19.20 - 19.40: Potenzielle neue Schritte besprechen
+- Sprint 4?
+### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal  
+
 # 28.07.2021 (18:30)
 
 ### 19.00 - 19.20: Schritte vom letzten Treffen
