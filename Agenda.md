@@ -1,3 +1,12 @@
+# 25.08.2021 (18:30)
+
+### 18.30 - 18.50: Schritte vom letzten Treffen
+- Auswertung Sprint 3
+- Sprint 4: was bei letzten Aufgaben aufgepopped?
+### 18.50 - 19.10: Potenzielle neue Schritte besprechen
+
+### 19.10 - 19.30: Konkrete Schritte bis nächstes Mal  
+
 # 11.08.2021 (18:30)
 
 ### 19.00 - 19.20: Schritte vom letzten Treffen
