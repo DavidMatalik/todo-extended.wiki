@@ -8,6 +8,7 @@
 - vielleicht mal Readme Datei wieder überarbeiten
 - webpack esm Problem
 - was macht Babel nochmal? Brauchen wir das noch?
+- Aufbau der webpack.config.js durchgehen (wir müssen den Scheiss verstehen!)
 ### 19.10 - 19.30: Konkrete Schritte bis nächstes Mal  
 
 # 11.08.2021 (18:30)
