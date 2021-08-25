@@ -1,3 +1,14 @@
+# 15.09.2021 (18:30)
+
+### 18.30 - 18.50: Schritte vom letzten Treffen
+1. Dokumentation besprechen
+2. Sprint 3 auswerten 
+3. Readme Struktur
+### 18.50 - 19.10: Potenzielle neue Schritte besprechen
+1. 
+1. 
+### 19.10 - 19.30: Konkrete Schritte bis nächstes Mal  
+
 # 25.08.2021 (18:30)
 
 ### 18.30 - 18.50: Schritte vom letzten Treffen
@@ -9,7 +20,10 @@
 - webpack esm Problem
 - was macht Babel nochmal? Brauchen wir das noch?
 - Aufbau der webpack.config.js durchgehen (wir müssen den Scheiss verstehen!)
-### 19.10 - 19.30: Konkrete Schritte bis nächstes Mal  
+### 19.10 - 19.30: Konkrete Schritte bis nächstes Mal
+- Readme überarbeiten (Projektstruktur einzeln abgebildet und kurz beschrieben, was es macht) (David & Christian)
+- einzelne Dateien für babel, eslint, webpack, firebase, vscode config, mit Kommentaren ergänzen (David & Christian)
+- Entscheidung 'webpack as esm' oder mit configs arbeiten für dev, prod und test (Christian)
 
 # 11.08.2021 (18:30)
 
