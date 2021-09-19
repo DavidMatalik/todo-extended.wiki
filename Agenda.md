@@ -5,7 +5,7 @@
 2. Sprint 3 auswerten 
 3. Readme Struktur
 ### 18.50 - 19.10: Potenzielle neue Schritte besprechen
-1. 
+1. [.firebase in gitignore file mit rein?](https://stackoverflow.com/questions/52130772/whats-the-purpose-of-firebase-hosting-alphanum-cache)
 1. 
 ### 19.10 - 19.30: Konkrete Schritte bis nächstes Mal  
 
