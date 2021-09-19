@@ -1,5 +1,7 @@
 [The HTTP Archive Tracks How the Web is Built.](https://httparchive.org/)
 
+[ECMAScript 6 Features](https://github.com/lukehoban/es6features)
+
 [Sprint Planung mit GitHub](https://codetree.com/guides/sprint-planning-github-issues)
 
 [MVC Desing Pattern in Vanilla JS](https://www.sitepoint.com/mvc-design-pattern-javascript/)
