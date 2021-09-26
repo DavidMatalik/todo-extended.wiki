@@ -1,3 +1,10 @@
+An welche Stelle sollen die User MVC Dateien?
+
+User Part (Login/Logout/Write/Delete User in DB)
+App Part (MVC Core first as console app?)
+DB Part (Model part (mapper.js) to write and read from database)
+Test Part
+
 # 15.09.2021 (18:30)
 
 ### 18.30 - 18.50: Schritte vom letzten Treffen
