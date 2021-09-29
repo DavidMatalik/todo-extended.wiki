@@ -5,6 +5,16 @@ An welche Stelle sollen die User MVC Dateien?
 * DB Part (Model part (mapper.js) to write and read from database)
 * Test Part
 
+# 13.10.2021 (18:30)
+
+### 18:00 - 18:50: Schritte vom letzten Treffen
+1. 
+1. 
+### 18:50 - 19:10: Potenzielle neue Schritte besprechen
+1. 
+1. 
+### 19:10 - 19:30: Konkrete Schritte bis nächstes Mal  
+
 # 15.09.2021 (18:30)
 
 ### 18.30 - 18.50: Schritte vom letzten Treffen
@@ -194,13 +204,13 @@ https://creately.com/blog/diagrams/class-diagram-relationships/
 
 # Agenda Vorlage
 
-### 19.00 - 19.20: Schritte vom letzten Treffen
+### 18:00 - 18:50: Schritte vom letzten Treffen
 1. 
+2. 
+### 18:50 - 19:10: Potenzielle neue Schritte besprechen
 1. 
-### 19.20 - 19.40: Potenzielle neue Schritte besprechen
-1. 
-1. 
-### 19.40 - 19.50: Konkrete Schritte bis nächstes Mal  
+2. 
+### 19:10 - 19:30: Konkrete Schritte bis nächstes Mal 
   
 
   
