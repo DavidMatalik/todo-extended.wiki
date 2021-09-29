@@ -1,18 +1,17 @@
-An welche Stelle sollen die User MVC Dateien?
-
-* User Part (Login/Logout/Write/Delete User in DB)
-* App Part (MVC Core first as console app?)
+* App Part (MVC Core first as console app)
 * DB Part (Model part (mapper.js) to write and read from database)
 * Test Part
 
 # 13.10.2021 (18:30)
 
 ### 18:30 - 18:50: Schritte vom letzten Treffen
-1. 
-1. 
+1. [.firebase in gitignore file mit rein?](https://stackoverflow.com/questions/52130772/whats-the-purpose-of-firebase-hosting-alphanum-cache) Viell. auch .github/workflows und .vscode/?
+2. Passiert da aktuell was mit den files in github/workflows?
+3. Auth Part besprechen 
+4. Model Implementierung (Console App)
 ### 18:50 - 19:10: Potenzielle neue Schritte besprechen
 1. 
-1. 
+2. 
 ### 19:10 - 19:30: Konkrete Schritte bis nächstes Mal  
 
 # 15.09.2021 (18:30)
