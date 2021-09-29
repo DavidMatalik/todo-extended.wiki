@@ -10,7 +10,7 @@
 3. Auth Part besprechen 
 4. Model Implementierung (Console App)
 ### 18:50 - 19:10: Potenzielle neue Schritte besprechen
-1. 
+1. package.json dokumentieren (Wo?)
 2. 
 ### 19:10 - 19:30: Konkrete Schritte bis nächstes Mal  
 
