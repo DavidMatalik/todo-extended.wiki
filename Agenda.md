@@ -7,7 +7,7 @@ An welche Stelle sollen die User MVC Dateien?
 
 # 13.10.2021 (18:30)
 
-### 18:00 - 18:50: Schritte vom letzten Treffen
+### 18:30 - 18:50: Schritte vom letzten Treffen
 1. 
 1. 
 ### 18:50 - 19:10: Potenzielle neue Schritte besprechen
