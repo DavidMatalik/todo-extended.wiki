@@ -1,28 +1,28 @@
 # Git
 ### Open help
-git --help
+`git --help`
 
 ### Delete local branch (useful after Pull Request, when remote branch was deleted)
-git branch -d **local-branch**
+`git branch -d **local-branch**`
 
 ### Force delete local branch
-git branch -D **local-branch**
+`git branch -D **local-branch**`
 
 ### Change branch to 'main' branch
-git checkout main
+`git checkout main`
 
 ### Merge 'Main' branch with 'local' branch (check that you are on your local branch, in that you wish to merge the changes from the 'Main' branch)
-git merge main
+`git merge main`
 
 # Webpack
 ### Open help
-webpack --help
+`webpack --help`
 
 ### Use webpack locally
-npx webpack
+`npx webpack`
 
 ### Use webpack in production mode (to minify code)
-webpack -p (maybe outdated in newer webpack version)
+`webpack -p (maybe outdated in newer webpack version)`
 
 ### Analyzing Bundle (webpack-bundle-analyzer must be installed)
 webpack --analyze
