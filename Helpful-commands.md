@@ -8,6 +8,12 @@ git branch -d **local-branch**
 ### Force delete local branch
 git branch -D **local-branch**
 
+### Change branch to 'main' branch
+git checkout main
+
+### Merge 'Main' branch with 'local' branch (check that you are on your local branch, in that you wish to merge the changes from the 'Main' branch)
+git merge main
+
 # Webpack
 ### Open help
 webpack --help
