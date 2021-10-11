@@ -5,8 +5,8 @@
 # 13.10.2021 (18:30)
 
 ### 18:30 - 18:50: Schritte vom letzten Treffen
-1. [.firebase in gitignore file mit rein?](https://stackoverflow.com/questions/52130772/whats-the-purpose-of-firebase-hosting-alphanum-cache) Viell. auch .github/workflows und .vscode/?
-2. Passiert da aktuell was mit den files in github/workflows?
+1. [.firebase in gitignore file mit rein?](https://stackoverflow.com/questions/52130772/whats-the-purpose-of-firebase-hosting-alphanum-cache) Viell. auch .github/workflows und .vscode/? 
+2. Passiert da aktuell was mit den files in github/workflows? Das zu deinem letzten PR verlinkte Issue wurde automatisch auf fertig gesetzt. Aber wurde nicht in Spalte erledigt geschoben, war aber auch noch in backlog. Vielleicht wenns in anderer Spalte gewesen wäre?
 3. Auth Part besprechen 
 4. Model Implementierung (Console App)
 5. Adnan (uptodate) meinte, dass dist folder auch in gitignore rein gehört
