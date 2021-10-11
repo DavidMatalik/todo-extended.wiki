@@ -9,6 +9,7 @@
 2. Passiert da aktuell was mit den files in github/workflows?
 3. Auth Part besprechen 
 4. Model Implementierung (Console App)
+5. Adnan (uptodate) meinte, dass dist folder auch in gitignore rein gehört
 ### 18:50 - 19:10: Potenzielle neue Schritte besprechen
 1. package.json dokumentieren (Wo?)
 2. 
