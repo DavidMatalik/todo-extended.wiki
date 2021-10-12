@@ -9,7 +9,8 @@
 2. Passiert da aktuell was mit den files in github/workflows? Das zu deinem letzten PR verlinkte Issue wurde automatisch auf fertig gesetzt. Aber wurde nicht in Spalte Done geschoben, war aber auch noch in Spalte Backlog. Vielleicht wenns in anderer Spalte gewesen wäre?
 3. Auth Part besprechen 
 4. Model Implementierung (Console App)
-5. Adnan (uptodate) meinte, dass dist folder auch in gitignore rein gehört
+5. Kurz präsentieren: Praktische Möglichkeit Code modular aufzubauen, vermutlich für uns relevant (erst in Todo angewendet)
+6. Adnan (uptodate) meinte, dass dist folder auch in gitignore rein gehört
 ### 18:50 - 19:10: Potenzielle neue Schritte besprechen
 1. package.json dokumentieren (Wo?)
 2. 
