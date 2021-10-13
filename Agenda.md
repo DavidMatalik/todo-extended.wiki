@@ -2,6 +2,20 @@
 * DB Part (Model part (mapper.js) to write and read from database)
 * Test Part
 
+# 26.10.2021 (18:30)
+
+### 18:30 - 18:50: Schritte vom letzten Treffen
+1. Kurz präsentieren: Praktische Möglichkeit Code modular aufzubauen, vermutlich für uns relevant (erst in Todo angewendet)
+2. [.firebase in gitignore file mit rein?](https://stackoverflow.com/questions/52130772/whats-the-purpose-of-firebase-hosting-alphanum-cache) Viell. auch .github/workflows und .vscode/? 
+3. Adnan (uptodate) meinte, dass dist folder auch in gitignore rein gehört
+4. Passiert da aktuell was mit den files in github/workflows? Das zu deinem letzten PR verlinkte Issue wurde automatisch auf fertig gesetzt. Aber wurde nicht in Spalte Done geschoben, war aber auch noch in Spalte Backlog. Vielleicht wenns in anderer Spalte gewesen wäre?
+5. Auth Part besprechen 
+6. Model Implementierung (Console App)
+### 18:50 - 19:10: Potenzielle neue Schritte besprechen
+1. package.json dokumentieren (Wo?)
+2. 
+### 19:10 - 19:30: Konkrete Schritte bis nächstes Mal 
+
 # 13.10.2021 (18:30)
 
 ### 18:30 - 18:50: Schritte vom letzten Treffen
@@ -205,7 +219,7 @@ https://creately.com/blog/diagrams/class-diagram-relationships/
 
 # Agenda Vorlage
 
-### 18:00 - 18:50: Schritte vom letzten Treffen
+### 18:30 - 18:50: Schritte vom letzten Treffen
 1. 
 2. 
 ### 18:50 - 19:10: Potenzielle neue Schritte besprechen
