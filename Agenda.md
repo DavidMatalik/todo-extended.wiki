@@ -1,4 +1,9 @@
-* App Part (MVC Core first as console app)
+Main issues:
+* Full webpack esm support (no need for full qualified path with .js ending)
+* Full compatibility for firebaseui with firebase v9  
+
+How the app is structured
+* App Part (MVC Core first as console app?)
 * DB Part (Model part (mapper.js) to write and read from database)
 * Test Part
 
