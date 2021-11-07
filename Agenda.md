@@ -3,7 +3,8 @@ Main issues:
 * Full compatibility for firebaseui with firebase v9  
 
 How the app is structured:
-* App Part (MVC Core first as console app?)
+* App Part (MVC)
+* Auth/FirebaseUI Part
 * DB Part (Model part (mapper.js) to write and read from database)
 * Test Part
 
@@ -12,6 +13,7 @@ How the app is structured:
 ### 18:30 - 18:50: Schritte vom letzten Treffen
 1. Auth Part besprechen (wie kann man es noch weiter auf MVC aufteilen?)
 2. Model Implementierung (Console App? => eher weiter machen mit Controller und View Part)
+3. Sprintplanung mit TDD Controller und View Part
 ### 18:50 - 19:10: Potenzielle neue Schritte besprechen
 1. 
 2. 
