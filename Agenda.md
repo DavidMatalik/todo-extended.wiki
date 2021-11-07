@@ -7,6 +7,16 @@ How the app is structured:
 * DB Part (Model part (mapper.js) to write and read from database)
 * Test Part
 
+# 10.11.2021 (18:30)
+
+### 18:30 - 18:50: Schritte vom letzten Treffen
+1. Auth Part besprechen (wie kann man es noch weiter auf MVC aufteilen?)
+2. Model Implementierung (Console App? => eher weiter machen mit Controller und View Part)
+### 18:50 - 19:10: Potenzielle neue Schritte besprechen
+1. 
+2. 
+### 19:10 - 19:30: Konkrete Schritte bis nächstes Mal 
+
 # 26.10.2021 (18:30)
 
 ### 18:30 - 18:50: Schritte vom letzten Treffen
