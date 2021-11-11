@@ -8,6 +8,16 @@ How the app is structured:
 * DB Part (Model part (mapper.js) to write and read from database)
 * Test Part
 
+# 24.11.2021 (18:30)
+
+### 18:30 - 18:50: Schritte vom letzten Treffen
+1. View Tests Möglichkeiten
+2. Index.js aufräumen
+### 18:50 - 19:10: Potenzielle neue Schritte besprechen
+1. 
+2. 
+### 19:10 - 19:30: Konkrete Schritte bis nächstes Mal 
+
 # 10.11.2021 (18:30)
 
 ### 18:30 - 18:50: Schritte vom letzten Treffen
@@ -18,6 +28,8 @@ How the app is structured:
 1. 
 2. 
 ### 19:10 - 19:30: Konkrete Schritte bis nächstes Mal 
+1. View Part Test => Recherchieren ob wir die Möglichkeit haben für den View Part Tests zu schreiben
+2.
 
 # 26.10.2021 (18:30)
 
