@@ -8,6 +8,17 @@ How the app is structured:
 * DB Part (Model part (mapper.js) to write and read from database)
 * Test Part
 
+# 15.12.2021 (18:30)
+
+### 18:30 - 18:50: Schritte vom letzten Treffen
+1. ESLint so konfigurieren, dass Fehler angezeigt werden
+2. Index.js aufräumen + Prettier 
+3. Chai-DOM installieren, falls möglich. 
+### 18:50 - 19:10: Potenzielle neue Schritte besprechen
+1. 
+2. 
+### 19:10 - 19:30: Konkrete Schritte bis nächstes Mal 
+
 # 24.11.2021 (18:30)
 
 ### 18:30 - 18:50: Schritte vom letzten Treffen
