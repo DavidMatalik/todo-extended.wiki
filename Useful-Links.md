@@ -8,6 +8,8 @@
 
 [Functional Mixins in JS as class alternative](https://medium.com/javascript-scene/functional-mixins-composing-software-ffb66d5e731c)
 
+[From CommonJS to ES Modules: How to modernize your Node.js app](https://electerious.medium.com/from-commonjs-to-es-modules-how-to-modernize-your-node-js-app-ad8cdd4fb662)
+
 # Webpack
 
 [Import CSS file into JS file](https://webpack.js.org/loaders/css-loader/)
