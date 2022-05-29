@@ -52,3 +52,6 @@
 
 # Testing
 [How To Test a Node.js Module with Mocha and Assert](https://www.digitalocean.com/community/tutorials/how-to-test-a-node-js-module-with-mocha-and-assert)
+
+# Node.js
+[The package.json guide](https://nodejs.dev/learn/the-package-json-guide)
