@@ -33,3 +33,13 @@
 # Firebase
 ### Update to the latest CLI version
 `npm install -g firebase-tools`
+
+# NPM
+### install latest package
+`npm i <package-name>@latest`
+
+### uninstall package
+`npm uninstall <package-name>`
+
+### install under devDependencies
+`npm install --save-dev <package-name>`
