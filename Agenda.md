@@ -24,6 +24,7 @@ How the app is structured:
 ### Liste mit Punkten
 1. Model Part sichten und auf fehlende Teile prüfen
 2. Kurz (max. 30 min) schauen, ob die Möglichkeit besteht, den Model Part in der (Browser) Console auszuführen (wie bei Tania)
+3. Controller Part definieren
 
 
 # 15.12.2021 (18:30)
