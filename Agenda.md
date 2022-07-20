@@ -1,12 +1,25 @@
 Main issues:
 * Full webpack esm support (no need for full qualified path with .js ending)
-* Full compatibility for firebaseui with firebase v9  
+* Full compatibility for firebaseui with firebase v9
+  
 
 How the app is structured:
 * App Part (MVC)
 * Auth/FirebaseUI Part
 * DB Part (Model part (mapper.js) to write and read from database)
 * Test Part
+
+# 24.07.2022 (13:00)
+
+### 13:00 - 13:30: Schritte vom letzten Treffen
+1. Liste mit Punkten priorisieren
+2. UML Diagramm verfeinern 
+3. Chai-DOM Tests pair programming/auswerten
+### 13:30 - 14:30: Potenzielle neue Schritte besprechen
+1. 
+2. 
+### 15:00 - 16:00: Konkrete Schritte bis nächstes Mal 
+
 
 # 15.12.2021 (18:30)
 
