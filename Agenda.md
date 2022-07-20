@@ -1,6 +1,8 @@
 Main issues:
 * Full webpack esm support (no need for full qualified path with .js ending)
 * Full compatibility for firebaseui with firebase v9
+1. Model Part sichten und auf fehlende Teile prüfen
+2. 
   
 
 How the app is structured:
