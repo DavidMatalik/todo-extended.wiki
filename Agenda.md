@@ -2,9 +2,7 @@
 ***
 Main issues:
 * Full webpack esm support (no need for full qualified path with .js ending)
-* Full compatibility for firebaseui with firebase v9
-1. Model Part sichten und auf fehlende Teile prüfen
-2. 
+* Full compatibility for firebaseui with firebase v9 
   
 
 How the app is structured:
@@ -23,6 +21,9 @@ How the app is structured:
 1. 
 2. 
 ### 15:00 - 16:00: Konkrete Schritte bis nächstes Mal 
+### Liste mit Punkten
+1. Model Part sichten und auf fehlende Teile prüfen
+2. Kurz (max. 30 min) schauen, ob die Möglichkeit besteht, den Model Part in der (Browser) Console auszuführen (wie bei Tania)
 
 
 # 15.12.2021 (18:30)
