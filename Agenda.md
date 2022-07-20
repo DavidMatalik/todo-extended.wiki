@@ -8,11 +8,11 @@ Main issues:
 How the app is structured:
 * App Part (MVC)
 > What is Model View Controller?
-MVC is one possible pattern for organizing your code. It's a popular one.
+> MVC is one possible pattern for organizing your code. It's a popular one.
 
-Model - Manages the data of an application
-View - A visual representation of the model
-Controller - Links the user and the system
+> Model - Manages the data of an application
+> View - A visual representation of the model
+> Controller - Links the user and the system
 
 The model is the data. In this todo application, that'll be the actual todos, and the methods that will add, edit, or delete them.
 
