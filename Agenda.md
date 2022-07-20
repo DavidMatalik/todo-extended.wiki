@@ -7,7 +7,7 @@ Main issues:
 
 How the app is structured:
 * App Part (MVC)
-What is Model View Controller?
+> What is Model View Controller?
 MVC is one possible pattern for organizing your code. It's a popular one.
 
 Model - Manages the data of an application
