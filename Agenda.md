@@ -20,7 +20,7 @@ The view is how the data is displayed. In this todo application, that will be th
 
 The controller connects the model and the view. It takes user input, such as clicking or typing, and handles callbacks for user interactions.
 
-The model never touches the view. The view never touches the model. The controller connects them.
+The model never touches the view. The view never touches the model. The controller connects them.> 
 
 * Auth/FirebaseUI Part
 * DB Part (Model part (mapper.js) to write and read from database)
