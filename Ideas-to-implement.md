@@ -1,0 +1,2 @@
+- Cypress
+- Checks on github: e.g. if all tests successful when branch is pushed
