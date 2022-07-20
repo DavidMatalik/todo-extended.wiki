@@ -1,3 +1,5 @@
+
+***
 Main issues:
 * Full webpack esm support (no need for full qualified path with .js ending)
 * Full compatibility for firebaseui with firebase v9
@@ -7,20 +9,21 @@ Main issues:
 
 How the app is structured:
 * App Part (MVC)
-> What is Model View Controller?
-> MVC is one possible pattern for organizing your code. It's a popular one.
 
-> Model - Manages the data of an application
-> View - A visual representation of the model
-> Controller - Links the user and the system
+What is Model View Controller?
+MVC is one possible pattern for organizing your code. It's a popular one.
 
-> The model is the data. In this todo application, that'll be the actual todos, and the methods that will add, edit, or delete them.
+* Model - Manages the data of an application
+* View - A visual representation of the model
+* Controller - Links the user and the system
 
-> The view is how the data is displayed. In this todo application, that will be the rendered HTML in the DOM and CSS.
+The model is the data. In this todo application, that'll be the actual todos, and the methods that will add, edit, or delete them.
 
-> The controller connects the model and the view. It takes user input, such as clicking or typing, and handles callbacks for user interactions.
+The view is how the data is displayed. In this todo application, that will be the rendered HTML in the DOM and CSS.
 
-> The model never touches the view. The view never touches the model. The controller connects them.
+The controller connects the model and the view. It takes user input, such as clicking or typing, and handles callbacks for user interactions.
+
+The model never touches the view. The view never touches the model. The controller connects them.
 
 * Auth/FirebaseUI Part
 * DB Part (Model part (mapper.js) to write and read from database)
@@ -299,3 +302,4 @@ https://creately.com/blog/diagrams/class-diagram-relationships/
   
 
   
+* * 
