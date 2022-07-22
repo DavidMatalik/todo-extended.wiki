@@ -15,8 +15,11 @@ How the app is structured:
 
 ### 13:00 - 13:30: Schritte vom letzten Treffen
 1. Liste mit Punkten priorisieren
-2. UML Diagramm verfeinern 
+2. UML Diagramm verfeinern - Wo Schwerpunkt legen? Was am Wichtigsten?
 3. Chai-DOM Tests pair programming/auswerten
+5. Für bind functions überhaupt tests?
+6. Genauer spezifizieren wie das mit order gemacht wird.
+7. Objekt oder Parameter in die render Funktionen übergeben?
 ### 13:30 - 14:30: Potenzielle neue Schritte besprechen
 1. 
 2. 
