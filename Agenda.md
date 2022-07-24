@@ -17,8 +17,10 @@ How the app is structured:
 1. Liste mit Punkten priorisieren
 2. UML Diagramm verfeinern - Wo Schwerpunkt legen? Was am Wichtigsten?
 ### 13:30 - 14:30: Potenzielle neue Schritte besprechen
-1. 
-2. 
+1. HTML-Gerüst teilweise in JS-Code übersetzen, siehe Tania
+2. Christian: Highlight tests für List, siehe done tests David
+3. Christian: Disable ES-Lint rule for unused variables
+4. David: renderTask tests, siehe Christians list tests
 ### 15:00 - 16:00: Konkrete Schritte bis nächstes Mal 
 ### Liste mit Punkten
 
