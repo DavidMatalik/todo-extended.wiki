@@ -11,6 +11,17 @@ How the app is structured:
 * DB Part (Model part (mapper.js) to write and read from database)
 * Test Part
 
+# Next
+### 18:30 - 18:50: Schritte vom letzten Treffen
+1. Issues für Item View Tests erstellen (Christian)
+2. 
+### 18:50 - 19:10: Potenzielle neue Schritte besprechen
+1. 
+2. 
+### 19:10 - 19:30: Konkrete Schritte bis nächstes Mal 
+  
+
+
 # 24.07.2022 (13:00)
 
 ### 13:00 - 13:30: Schritte vom letzten Treffen
