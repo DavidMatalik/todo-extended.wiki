@@ -16,7 +16,7 @@ How the app is structured:
 1. Issues für Item View Tests erstellen (Christian)
 2. 
 ### 18:50 - 19:10: Potenzielle neue Schritte besprechen
-1. 
+1. Was wird in die renderAll Methode übergeben? (Zusammen abstimmen)
 2. 
 ### 19:10 - 19:30: Konkrete Schritte bis nächstes Mal 
   
